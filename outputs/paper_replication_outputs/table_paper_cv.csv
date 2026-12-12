@@ -1,0 +1,6 @@
+Model,Mean RMSE (10-fold),Std
+Ensemble VR,2.0209,0.56
+SVR,2.0615,0.5602
+XGBRegressor,2.1627,0.5243
+CatBoost,2.133,0.5255
+Linear Regression,2.0218,0.5584

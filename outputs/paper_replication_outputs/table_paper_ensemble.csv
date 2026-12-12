@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2,Paper MAE,Paper RMSE,Paper R2
+Best single model (Linear Regression),0.4523,1.8044,0.7697,0.4442,1.7994,0.7709
+Ensemble VR (paper-style weights),0.4533,1.8034,0.7699,0.443,1.7981,0.7716
+Ensemble VR (constrained weights),0.4479,1.8025,0.7701,,,

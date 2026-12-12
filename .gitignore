@@ -1,0 +1,15 @@
+# Local Python environments and generated caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local and model-generated files
+.DS_Store
+catboost_info/
+outputs/paper_replication_outputs.zip
+
+# Local-only report and Office temporary lock files
+/Student Academic FINAL.docx
+~$*.docx
